@@ -1,0 +1,767 @@
+:root {
+  --bg: #0d0e0f;
+  --fg: #d4be98;
+  --card: #131415;
+  --muted: #1a1c1e;
+  --muted-fg: #928374;
+  --border: #252729;
+  --terminal: #b8c572;
+  --terminal-red: #ef7d6e;
+  --terminal-orange: #f09658;
+  --terminal-yellow: #e0b05e;
+  --terminal-aqua: #8fc493;
+  --terminal-blue: #88bfb3;
+  --terminal-purple: #d3869b;
+  --terminal-dim: #8a8178;
+
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  font-size: 15px;
+  line-height: 1.65;
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+}
+
+::selection {
+  background: var(--terminal);
+  color: var(--bg);
+}
+
+:focus-visible {
+  outline: 1px solid var(--terminal);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 60;
+  padding: 0.45rem 0.75rem;
+  background: var(--card);
+  border: 1px solid var(--terminal);
+  color: var(--terminal);
+  font-size: 0.75rem;
+}
+
+/* Color utilities */
+.text-terminal { color: var(--terminal); }
+.text-terminal-red { color: var(--terminal-red); }
+.text-terminal-orange { color: var(--terminal-orange); }
+.text-terminal-yellow { color: var(--terminal-yellow); }
+.text-terminal-aqua { color: var(--terminal-aqua); }
+.text-terminal-blue { color: var(--terminal-blue); }
+.text-terminal-purple { color: var(--terminal-purple); }
+.text-terminal-dim { color: var(--terminal-dim); }
+.text-muted { color: var(--muted-fg); }
+
+.terminal-glow {
+  text-shadow: 0 0 12px rgba(184, 197, 114, 0.35);
+}
+
+/* Fixed Navbar matching heyamit.dev */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background: rgba(13, 14, 15, 0.84);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(37, 39, 41, 0.55);
+}
+
+.nav-inner {
+  max-width: 56rem; /* max-w-4xl */
+  margin-inline: auto;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .nav-inner {
+    padding-inline: 1.5rem;
+  }
+}
+
+.brand {
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  transition: opacity 0.15s;
+}
+
+.brand:hover {
+  opacity: 0.8;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+@media (min-width: 640px) {
+  .nav-links {
+    gap: 1.15rem;
+  }
+}
+
+.nav-links a {
+  font-size: 0.75rem;
+  color: var(--muted-fg);
+  white-space: nowrap;
+  transition: color 0.15s;
+}
+
+.nav-links a:hover {
+  color: var(--fg);
+}
+
+/* Main container */
+.container {
+  max-width: 56rem;
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-inline: 1.5rem;
+  }
+}
+
+/* Hero Section */
+.hero {
+  padding-top: 5.5rem;
+  padding-bottom: 3.5rem;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding-top: 6.5rem;
+    padding-bottom: 4rem;
+  }
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .hero-grid {
+    grid-template-columns: auto 1fr;
+    gap: 3.25rem;
+  }
+}
+
+/* Borderless Interactive ASCII Portrait matching heyamit.dev */
+.ascii-wrap {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+
+.ascii-canvas {
+  display: block;
+  width: 100%;
+  max-width: 20rem; /* max-w-xs */
+  height: auto;
+  cursor: pointer;
+  touch-action: none;
+}
+
+@media (min-width: 768px) {
+  .ascii-canvas {
+    max-width: 22rem; /* md:max-w-sm */
+  }
+}
+
+.hero-content {
+  min-width: 0;
+  position: relative;
+}
+
+.open-stamp {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  transform: rotate(-4deg);
+  transition: transform 0.25s ease;
+  padding: 2px 4px;
+  border: 1px solid rgba(184, 197, 114, 0.5);
+  border-radius: 2px;
+  background: var(--bg);
+  user-select: none;
+}
+
+@media (min-width: 768px) {
+  .open-stamp {
+    position: absolute;
+    top: 0;
+    right: 1rem;
+    margin-bottom: 0;
+    transform: rotate(-16deg);
+  }
+
+  .open-stamp:hover {
+    transform: rotate(0deg);
+  }
+}
+
+.open-stamp-inner {
+  border: 1px solid rgba(184, 197, 114, 0.3);
+  padding: 1px 6px;
+  white-space: nowrap;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--terminal);
+}
+
+.whoami {
+  font-size: 0.75rem;
+  color: var(--muted-fg);
+  letter-spacing: 0.025em;
+  margin-bottom: 0.45rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.hero-name {
+  font-family: var(--font-sans);
+  font-size: 1.875rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  color: var(--fg);
+}
+
+@media (min-width: 768px) {
+  .hero-name {
+    font-size: 2.65rem;
+  }
+}
+
+.hero-sub {
+  margin-top: 0.45rem;
+  font-size: 0.8rem;
+  color: var(--terminal-dim);
+}
+
+.hero-bio {
+  margin-top: 1rem;
+  font-size: 0.92rem;
+  color: var(--muted-fg);
+  line-height: 1.65;
+  max-width: 48ch;
+}
+
+.skill-tags {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.tag {
+  padding: 2px 8px;
+  font-size: 11px;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  transition: border-color 0.15s;
+}
+
+.tag:hover {
+  border-color: currentColor;
+}
+
+.social-icons {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.6rem;
+  color: var(--muted-fg);
+  font-size: 0.75rem;
+  border-radius: 2px;
+  transition: color 0.15s;
+}
+
+.icon-link:hover {
+  color: var(--terminal);
+}
+
+/* Section blocks */
+.section {
+  padding-block: 2.5rem;
+}
+
+.section-prompt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.75rem;
+  color: var(--muted-fg);
+}
+
+/* Experience timeline matching heyamit.dev */
+.exp-timeline {
+  position: relative;
+  margin-left: 0.5rem;
+}
+
+.exp-entry {
+  position: relative;
+  display: flex;
+  gap: 1rem;
+  padding-bottom: 1.75rem;
+}
+
+.exp-entry:last-child {
+  padding-bottom: 0;
+}
+
+.exp-line {
+  position: absolute;
+  left: 5px;
+  top: 0.8rem;
+  bottom: -0.5rem;
+  width: 1px;
+  background: var(--border);
+}
+
+.exp-dot {
+  position: relative;
+  z-index: 10;
+  margin-top: 0.28rem;
+  width: 11px;
+  height: 11px;
+  border-radius: 9999px;
+  flex-shrink: 0;
+  border: 2px solid var(--bg);
+  background: var(--terminal);
+}
+
+.exp-dot--aqua {
+  background: var(--terminal-aqua);
+}
+
+.exp-dot--yellow {
+  background: var(--terminal-yellow);
+}
+
+.exp-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.exp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.exp-role {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--terminal);
+}
+
+.exp-meta {
+  font-size: 0.75rem;
+  color: var(--terminal-dim);
+}
+
+.exp-company {
+  font-size: 0.8rem;
+  color: var(--fg);
+  margin-top: 0.15rem;
+}
+
+.exp-bullets {
+  margin-top: 0.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: var(--muted-fg);
+  line-height: 1.6;
+}
+
+.exp-bullets code {
+  color: var(--terminal-aqua);
+  font-size: 0.82rem;
+}
+
+.exp-stack {
+  margin-top: 0.65rem;
+  font-size: 0.75rem;
+  color: var(--terminal-blue);
+}
+
+/* Projects grid */
+.projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.project-card {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 3px;
+  padding: 1.25rem;
+  transition: border-color 0.15s;
+}
+
+.project-card:hover {
+  border-color: rgba(184, 197, 114, 0.45);
+}
+
+.project-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.project-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--fg);
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+  font-size: 0.75rem;
+}
+
+.project-links a {
+  color: var(--muted-fg);
+  transition: color 0.15s;
+}
+
+.project-links a:hover {
+  color: var(--terminal);
+}
+
+.project-bullets {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.84rem;
+  color: var(--muted-fg);
+  line-height: 1.6;
+}
+
+.project-tags {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+/* Skills Matrix Box */
+.terminal-box {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 3px;
+  padding: 1.25rem;
+}
+
+.skills-table {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 0.84rem;
+}
+
+.skill-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.25rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid rgba(37, 39, 41, 0.6);
+}
+
+.skill-row:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+@media (min-width: 640px) {
+  .skill-row {
+    grid-template-columns: 200px 1fr;
+    gap: 1rem;
+  }
+}
+
+.skill-key {
+  color: var(--terminal-aqua);
+  font-size: 0.8rem;
+}
+
+.skill-val {
+  color: var(--fg);
+}
+
+/* Education & Achievements */
+.edu-box {
+  border: 1px solid rgba(138, 129, 120, 0.22);
+  border-radius: 3px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.edu-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.edu-school {
+  font-weight: 600;
+  color: var(--fg);
+  font-size: 0.92rem;
+}
+
+.edu-deg {
+  color: var(--muted-fg);
+  font-size: 0.84rem;
+}
+
+.edu-meta {
+  font-size: 0.78rem;
+  color: var(--terminal-yellow);
+}
+
+/* Contact form matching heyamit.dev #hire */
+.hire-form {
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: var(--card);
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.hire-form.is-highlighted {
+  border-color: var(--terminal);
+  box-shadow: 0 0 15px rgba(184, 197, 114, 0.14);
+}
+
+.form-row {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--border);
+  padding: 0.55rem 1rem;
+  font-size: 0.84rem;
+}
+
+.form-label {
+  width: 4.5rem;
+  flex-shrink: 0;
+  color: var(--terminal-aqua);
+  font-size: 0.8rem;
+}
+
+.form-input,
+.form-textarea {
+  flex: 1;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.85rem;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: rgba(146, 131, 116, 0.55);
+  font-style: italic;
+}
+
+.form-input:focus-visible,
+.form-textarea:focus-visible {
+  outline: none;
+}
+
+.form-msg-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+}
+
+.form-textarea {
+  resize: none;
+  line-height: 1.6;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.send-btn {
+  font-size: 0.8rem;
+  color: var(--terminal);
+  padding: 0.25rem 0.65rem;
+  border: 1px solid rgba(184, 197, 114, 0.4);
+  border-radius: 2px;
+  transition: background-color 0.15s, opacity 0.15s;
+}
+
+.send-btn:hover:not(:disabled) {
+  background: rgba(184, 197, 114, 0.12);
+}
+
+.send-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.quick-contact {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.78rem;
+  color: var(--muted-fg);
+}
+
+.copy-btn {
+  color: var(--fg);
+  text-decoration: underline;
+  text-decoration-color: var(--border);
+  text-underline-offset: 3px;
+}
+
+.copy-btn:hover {
+  color: var(--terminal);
+  text-decoration-color: var(--terminal);
+}
+
+/* Footer matching heyamit.dev */
+.site-footer {
+  margin-top: auto;
+  border-top: 1px solid rgba(37, 39, 41, 0.4);
+  padding: 0.9rem 1rem 1.15rem;
+}
+
+@media (min-width: 640px) {
+  .site-footer {
+    padding-inline: 1.5rem;
+  }
+}
+
+.footer-inner {
+  max-width: 56rem;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--terminal-dim);
+}
+
+.back-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--muted-fg);
+  transition: color 0.15s;
+}
+
+.back-top:hover {
+  color: var(--terminal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Front-end projects by Budida Sumanth — responsive, mobile-first web interfaces built with HTML5, CSS3, and JavaScript.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <title>Projects · Budida Sumanth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Inter:wght@700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a href="#content" class="skip-link">Skip to content</a>
+
+  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+    <defs>
+      <filter id="chalk-rough" x="-5%" y="-20%" width="110%" height="140%">
+        <feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="3" result="n"></feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="container site-header">
+    <a href="index.html" class="chalk brand-wordmark" aria-label="Home">sumanth</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="projects.html" class="link" aria-current="page">Projects</a></li>
+        <li><a href="index.html#skills" class="link">Skills</a></li>
+        <li><a href="index.html#timeline" class="link">So far</a></li>
+        <li><a href="index.html#say-hi" class="link">Say hi</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content" class="container">
+    <section class="fade-up" aria-labelledby="projects-page-title">
+      <h1 id="projects-page-title" class="chalk" style="font-size:2.5rem; line-height:1.1">Projects</h1>
+      <p class="text-sm text-muted" style="margin-top:0.75rem; max-width:58ch">
+        Clean UI layouts, semantic markup, and mobile-first styling built with HTML5, CSS3, and JavaScript basics.
+      </p>
+    </section>
+
+    <section id="restaurant" class="section-block fade-up project-card-detail" aria-labelledby="restaurant-title">
+      <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; flex-wrap:wrap">
+        <div>
+          <h2 id="restaurant-title" style="font-family:var(--font-sans); font-weight:700; font-size:1.5rem; color:var(--color-text)">
+            Responsive Restaurant Website
+          </h2>
+          <p class="text-sm text-muted" style="margin-top:0.25rem">
+            HTML5 · CSS3 · Mobile-First UI
+          </p>
+        </div>
+        <a href="https://github.com/sumanth-budida" target="_blank" rel="noopener" class="link text-sm text-muted" style="display:inline-flex; align-items:center; min-height:44px">
+          GitHub&nbsp;<span class="ext" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <p style="margin-top:1.25rem; max-width:60ch">
+        Developed a responsive restaurant website using HTML5 and CSS3, featuring clean UI layouts and user-friendly navigation, with a mobile-first design for device compatibility across phones, tablets, and desktops.
+      </p>
+
+      <ul style="margin-top:1rem; display:flex; flex-direction:column; gap:0.5rem; max-width:60ch" class="text-sm text-muted">
+        <li>— Structured semantic HTML5 sections for hero showcase, menu categories, and contact info.</li>
+        <li>— Built mobile-first CSS3 stylesheets using flexible grids and responsive breakpoints.</li>
+        <li>— Focused on clean visual hierarchy, accessible contrast, and smooth navigation flows.</li>
+      </ul>
+
+      <!-- Interactive chalk layout diagram matching ayush64.me/projects -->
+      <figure class="dg-figure" data-dg-wrap>
+        <div class="dg-stage">
+          <svg class="dg" viewBox="0 0 600 220" role="img" aria-label="Responsive Restaurant Website layout architecture">
+            <g class="dg-strokes">
+              <!-- Connections from Mobile Viewport -> CSS Breakpoints -> Sections -->
+              <path class="draw" d="M 138 66 H 214" pathLength="1" style="--d:180ms"></path>
+              <path class="draw head" d="M 207 62 L 215 66 L 207 70" pathLength="1" style="--d:320ms"></path>
+
+              <path class="draw" d="M 380 66 H 442" pathLength="1" style="--d:360ms"></path>
+              <path class="draw head" d="M 435 62 L 443 66 L 435 70" pathLength="1" style="--d:500ms"></path>
+
+              <path class="draw" d="M 297 92 V 136" pathLength="1" style="--d:420ms"></path>
+              <path class="draw head" d="M 293 129 L 297 137 L 301 129" pathLength="1" style="--d:560ms"></path>
+
+              <path class="draw" d="M 520 92 V 136" pathLength="1" style="--d:520ms"></path>
+              <path class="draw head" d="M 516 129 L 520 137 L 524 129" pathLength="1" style="--d:660ms"></path>
+            </g>
+
+            <g class="dg-node" tabindex="0" role="button" aria-label="Semantic HTML5: clean document outline with header, nav, menu sections, and footer." data-note="Semantic HTML5: clean document outline with header, nav, menu sections, and footer.">
+              <path class="draw box" d="M 18 40 H 132 Q 138 40 138 46 V 86 Q 138 92 132 92 H 18 Q 12 92 12 86 V 46 Q 12 40 18 40 Z" pathLength="1" style="--d:80ms"></path>
+              <text x="75" y="66" text-anchor="middle" dominant-baseline="central" font-size="11" style="--d:380ms">HTML5 Base</text>
+            </g>
+
+            <g class="dg-node accent" tabindex="0" role="button" aria-label="Mobile-First CSS3: base styles tuned for small screens first, then scaled up cleanly." data-note="Mobile-First CSS3: base styles tuned for small screens first, then scaled up cleanly.">
+              <path class="draw box" d="M 224 40 H 374 Q 380 40 380 46 V 86 Q 380 92 374 92 H 224 Q 218 92 218 86 V 46 Q 218 40 224 40 Z" pathLength="1" style="--d:220ms"></path>
+              <text x="299" y="66" text-anchor="middle" dominant-baseline="central" font-size="11" style="--d:520ms">Mobile-First CSS</text>
+            </g>
+
+            <g class="dg-node" tabindex="0" role="button" aria-label="Clean Navigation: user-friendly header and intuitive section jumps across viewports." data-note="Clean Navigation: user-friendly header and intuitive section jumps across viewports.">
+              <path class="draw box" d="M 452 40 H 582 Q 588 40 588 46 V 86 Q 588 92 582 92 H 452 Q 446 92 446 86 V 46 Q 446 40 452 40 Z" pathLength="1" style="--d:340ms"></path>
+              <text x="517" y="66" text-anchor="middle" dominant-baseline="central" font-size="11" style="--d:640ms">Navigation UI</text>
+            </g>
+
+            <g class="dg-node" tabindex="0" role="button" aria-label="Menu & Layout Grid: structured dish cards that stack cleanly on phones and expand on desktop." data-note="Menu & Layout Grid: structured dish cards that stack cleanly on phones and expand on desktop.">
+              <path class="draw box" d="M 224 140 H 374 Q 380 140 380 146 V 186 Q 380 192 374 192 H 224 Q 218 192 218 186 V 146 Q 218 140 224 140 Z" pathLength="1" style="--d:440ms"></path>
+              <text x="299" y="166" text-anchor="middle" dominant-baseline="central" font-size="11" style="--d:740ms">Responsive Grid</text>
+            </g>
+
+            <g class="dg-node" tabindex="0" role="button" aria-label="Device Compatibility: verified spacing, readable typography, and tap targets across screens." data-note="Device Compatibility: verified spacing, readable typography, and tap targets across screens.">
+              <path class="draw box" d="M 452 140 H 582 Q 588 140 588 146 V 186 Q 588 192 582 192 H 452 Q 446 192 446 186 V 146 Q 446 140 452 140 Z" pathLength="1" style="--d:540ms"></path>
+              <text x="517" y="166" text-anchor="middle" dominant-baseline="central" font-size="11" style="--d:840ms">Usability Check</text>
+            </g>
+          </svg>
+        </div>
+        <figcaption class="dg-caption">
+          <span class="dg-note" aria-live="polite" data-dg-note>Hover or tap a box to see what it handles.</span>
+          <button type="button" class="link" style="flex-shrink:0; min-height:44px; cursor:pointer" data-dg-redraw>redraw</button>
+        </figcaption>
+      </figure>
+
+      <ul class="stack-pills" aria-label="Stack">
+        <li class="stack-pill">HTML5</li>
+        <li class="stack-pill">CSS3</li>
+        <li class="stack-pill">Responsive Design</li>
+        <li class="stack-pill">Mobile-First</li>
+      </ul>
+    </section>
+
+    <p style="margin-top:3rem" class="text-sm">
+      <a href="index.html" class="link text-muted">← Back to home</a>
+    </p>
+  </main>
+
+  <footer class="container site-footer">
+    <p class="footer-meta">
+      <span>© 2026 Budida Sumanth</span>
+      <span aria-hidden="true">·</span>
+      <span>Nellore, Andhra Pradesh</span>
+      <span aria-hidden="true">·</span>
+      <a class="link" href="https://github.com/sumanth-budida" rel="me noopener" target="_blank">GitHub</a>
+      <a class="link" href="https://www.linkedin.com/in/sumanth-budida/" rel="me noopener" target="_blank">LinkedIn</a>
+    </p>
+    <a href="#top" class="link back-top" data-top>back to top ↑</a>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

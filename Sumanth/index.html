@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Budida Sumanth — Front-End Developer crafting responsive websites with clean UI layouts and mobile-first design.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <title>Budida Sumanth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Inter:wght@700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a href="#content" class="skip-link">Skip to content</a>
+
+  <!-- Shared chalk turbulence filter for hand-drawn SVG strokes -->
+  <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+    <defs>
+      <filter id="chalk-rough" x="-5%" y="-20%" width="110%" height="140%">
+        <feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="3" result="n"></feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="container site-header">
+    <a href="index.html" class="chalk brand-wordmark" aria-label="Home">sumanth</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="projects.html" class="link">Projects</a></li>
+        <li><a href="#skills" class="link">Skills</a></li>
+        <li><a href="#timeline" class="link">So far</a></li>
+        <li><a href="#say-hi" class="link">Say hi</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="content" class="container">
+    <!-- Banner & Avatar -->
+    <section class="banner" aria-label="Banner">
+      <img src="assets/banner.png" alt="" width="1280" height="320" decoding="async" class="banner-img" aria-hidden="true">
+      <div class="banner-dim" aria-hidden="true"></div>
+      <div class="banner-fade" aria-hidden="true"></div>
+
+      <picture class="banner-avatar-wrap">
+        <img src="assets/avatar.jpg" alt="Budida Sumanth" width="96" height="96" loading="eager" decoding="async" class="banner-avatar">
+      </picture>
+
+      <p class="chalk fade-up banner-quote" style="--delay:400ms">clean layouts, mobile-first always</p>
+    </section>
+
+    <!-- Intro -->
+    <section class="intro-section" aria-labelledby="intro-name">
+      <div class="fade-up intro-header">
+        <h1 id="intro-name" class="intro-name">
+          Budida <span class="nowrap">Sumanth<span class="pixel" aria-hidden="true"></span></span>
+        </h1>
+
+        <div class="intro-actions">
+          <ul class="profile-icons" aria-label="Profiles">
+            <li>
+              <a href="https://github.com/sumanth-budida" target="_blank" rel="me noopener" aria-label="GitHub" title="GitHub (@sumanth-budida)" class="icon-btn">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path>
+                </svg>
+              </a>
+            </li>
+            <li class="tooltip-wrap">
+              <button type="button" aria-label="Download resume" aria-haspopup="dialog" aria-controls="resume-dialog" class="icon-btn" data-resume-open>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M12 3v12"></path>
+                  <path d="m7 10 5 5 5-5"></path>
+                  <path d="M5 21h14"></path>
+                </svg>
+              </button>
+              <span class="tooltip" aria-hidden="true">Download resume</span>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/sumanth-budida/" target="_blank" rel="me noopener" aria-label="LinkedIn" title="LinkedIn (Sumanth Budida)" class="icon-btn">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+                </svg>
+              </a>
+            </li>
+          </ul>
+
+          <span class="status-badge-divider" title="Available for entry-level Front-End Developer roles">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Fresher</span>
+          </span>
+        </div>
+      </div>
+
+      <p class="fade-up intro-subtitle" style="--delay:150ms">Front-end developer · Nellore, Andhra Pradesh</p>
+
+      <div class="fade-up badge-row" style="--delay:200ms">
+        <span class="pill-badge">
+          <span class="pill-badge-muted">Degree</span>
+          <strong>B.Tech 2023–2027</strong>
+        </span>
+        <span class="pill-badge">
+          <span class="pill-badge-muted">University</span>
+          <strong>JNTUA</strong>
+        </span>
+        <a href="#say-hi" class="pill-badge">
+          <span class="pill-badge-muted">Role</span>
+          <span>Open to entry-level UI</span>
+        </a>
+      </div>
+
+      <div class="fade-up bio-stack" style="--delay:300ms">
+        <p>
+          I'm a Front-End Developer (Fresher) and B.Tech student from Nellore, Andhra Pradesh. I build
+          <span class="mark" style="--dur:500ms; --ease:ease-out; --delay:550ms">responsive websites
+            <svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false" style="left:-1%; bottom:-6px; width:102%; height:8px">
+              <path d="M1 4 C 30 6, 60 2, 99 5" pathLength="1" stroke-width="2.6"></path>
+            </svg>
+          </span>
+          with HTML5 and CSS3, focusing on clean UI layouts and mobile-first design.
+        </p>
+
+        <p>
+          Lately I've been building projects like my
+          <span class="mark" style="--dur:500ms; --ease:ease-out; --delay:750ms">
+            <a class="link" href="projects.html#restaurant">Responsive Restaurant Website</a>
+            <svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false" style="left:-1%; bottom:-6px; width:102%; height:8px">
+              <path d="M1 5 C 25 3, 55 6, 99 4" pathLength="1" stroke-width="2.6"></path>
+            </svg>
+          </span>
+          while continuously sharpening my skills in layout, styling, usability, and JavaScript basics.
+        </p>
+
+        <p>
+          I'm seeking an entry-level front-end role where I can contribute to UI development and grow professionally.
+        </p>
+      </div>
+    </section>
+
+    <!-- Resume Modal -->
+    <dialog id="resume-dialog" class="resume-dialog" aria-labelledby="resume-dialog-title">
+      <div class="dialog-card">
+        <div class="dialog-head">
+          <div>
+            <h2 id="resume-dialog-title" class="dialog-title">Resume</h2>
+            <p class="text-sm text-muted" style="margin-top:0.25rem">View it in your browser or save a copy.</p>
+          </div>
+          <button type="button" class="dialog-close" aria-label="Close" data-resume-close>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+              <path d="M6 6l12 12M18 6 6 18"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="dialog-actions">
+          <a href="assets/Budida_Sumanth_Resume.pdf" target="_blank" rel="noopener" class="btn-outline" data-resume-close>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+            View
+          </a>
+          <a href="assets/Budida_Sumanth_Resume.pdf" download="Budida_Sumanth_Resume.pdf" class="btn-accent" data-resume-close>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 3v12"></path>
+              <path d="m7 10 5 5 5-5"></path>
+              <path d="M5 21h14"></path>
+            </svg>
+            Download
+          </a>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Work -->
+    <section id="work" class="section-block fade-up" aria-labelledby="work-heading">
+      <h2 id="work-heading" class="chalk section-heading">Work</h2>
+
+      <ul class="work-list">
+        <li class="work-item">
+          <span class="work-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+              <path d="M3 9h18"></path>
+              <path d="M9 9v11"></path>
+            </svg>
+          </span>
+          <div class="work-body">
+            <span class="live">
+              <a href="projects.html#restaurant" class="link work-title">
+                Responsive Restaurant Website&nbsp;<span class="ext text-muted" aria-hidden="true">↗</span>
+              </a>
+              <span class="live-card" aria-hidden="true">
+                <span class="live-bar">
+                  <span class="live-dots"><i></i><i></i><i></i></span>
+                  <span class="live-url">mobile-first · html5 &amp; css3</span>
+                </span>
+                <img src="assets/restaurant-preview.png" alt="" width="320" height="200" loading="lazy" decoding="async" class="live-img">
+              </span>
+            </span>
+            <span class="work-desc">
+              Developed a responsive restaurant website using HTML5 and CSS3, featuring clean UI layouts and user-friendly navigation with a mobile-first design for device compatibility.
+            </span>
+            <ul class="stack-pills" aria-label="Technologies used">
+              <li class="stack-pill">HTML5</li>
+              <li class="stack-pill">CSS3</li>
+              <li class="stack-pill">Mobile-First</li>
+              <li class="stack-pill">Responsive UI</li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+
+      <p style="margin-top:1.5rem" class="text-sm">
+        <a class="link text-muted" href="projects.html">All projects, in detail →</a>
+      </p>
+    </section>
+
+    <!-- Skills & Languages -->
+    <section id="skills" class="section-block-lg fade-up" aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="chalk section-heading">Toolkit</h2>
+
+      <div class="skills-grid">
+        <div>
+          <h3 class="group-label">Core Skills</h3>
+          <ul class="stack-pills" style="margin-top:0">
+            <li class="stack-pill" style="color:var(--color-text)">HTML5</li>
+            <li class="stack-pill" style="color:var(--color-text)">CSS3</li>
+            <li class="stack-pill" style="color:var(--color-text)">Responsive Web Design</li>
+            <li class="stack-pill" style="color:var(--color-text)">Mobile-First Layouts</li>
+            <li class="stack-pill" style="color:var(--color-text)">Clean UI Styling</li>
+            <li class="stack-pill" style="color:var(--color-text)">JavaScript (Basics)</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="group-label">Languages</h3>
+          <ul class="lang-list">
+            <li class="lang-row">
+              <span>English</span>
+              <span class="text-muted text-xs">Proficient</span>
+            </li>
+            <li class="lang-row">
+              <span>Telugu</span>
+              <span class="text-muted text-xs">Native</span>
+            </li>
+            <li class="lang-row">
+              <span>Hindi</span>
+              <span class="text-muted text-xs">Intermediate</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section id="timeline" class="section-block-lg fade-up" aria-labelledby="tl-heading">
+      <h2 id="tl-heading" class="chalk section-heading">So far</h2>
+
+      <div class="timeline-wrap">
+        <span class="tl-line" aria-hidden="true"></span>
+        <ul class="tl-list">
+          <li class="fade-up tl-item" style="--delay:150ms">
+            <span class="tl-node" aria-hidden="true"></span>
+            <span class="tl-date">2023 – 2027</span>
+            <details class="tl-details">
+              <summary>
+                <span>
+                  <span style="display:block">Bachelor of Technology</span>
+                  <span class="text-sm text-muted" style="display:block">Priyadarshini College Of Engineering / JNTUA</span>
+                </span>
+                <span class="tl-plus" aria-hidden="true">+</span>
+              </summary>
+              <p class="tl-extra">
+                Pursuing B.Tech while building responsive, mobile-first front-end interfaces with HTML5, CSS3, and JavaScript basics.
+              </p>
+            </details>
+            <span class="chalk chalk-accent tl-margin-note">graduating 2027</span>
+          </li>
+
+          <li class="fade-up tl-item" style="--delay:400ms">
+            <span class="tl-node" aria-hidden="true"></span>
+            <span class="tl-date">Now</span>
+            <details class="tl-details">
+              <summary>
+                <span>
+                  <span style="display:block">Front-End UI Projects</span>
+                  <span class="text-sm text-muted" style="display:block">Responsive Restaurant Website &amp; mobile-first layout practice.</span>
+                </span>
+                <span class="tl-plus" aria-hidden="true">+</span>
+              </summary>
+              <p class="tl-extra">
+                Continuously enhancing front-end skills in semantic HTML, modern CSS layout, styling, and usability across devices.
+              </p>
+            </details>
+          </li>
+
+          <li class="fade-up tl-item" style="--delay:650ms">
+            <span class="tl-node" aria-hidden="true"></span>
+            <span class="tl-date">2021 – 2023</span>
+            <details class="tl-details">
+              <summary>
+                <span>
+                  <span style="display:block">Higher Secondary</span>
+                  <span class="text-sm text-muted" style="display:block">Krishna Chaitanya Junior College</span>
+                </span>
+              </summary>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact / Say hi -->
+    <section id="say-hi" class="section-block-lg fade-up" aria-labelledby="hi-heading">
+      <h2 id="hi-heading" class="chalk section-heading">
+        Say
+        <span class="mark" style="--dur:700ms; --ease:ease-in-out; --delay:0ms">hi
+          <svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true" focusable="false" style="inset:-30% -10%; width:120%; height:160%">
+            <path d="M52 3 C 82 3, 98 10, 96 21 C 94 32, 72 37, 48 37 C 22 37, 2 31, 4 19 C 6 8, 28 2, 54 3" pathLength="1" stroke-width="2.6"></path>
+          </svg>
+        </span>
+      </h2>
+
+      <p class="contact-row">
+        <button type="button" class="link copy-btn" data-copy="sumantharyan2004@gmail.com" data-feedback="copied-email" data-fallback-href="mailto:sumantharyan2004@gmail.com" aria-describedby="copied-email">
+          sumantharyan2004@gmail.com
+        </button>
+        <span id="copied-email" class="chalk chalk-accent copied-feedback" aria-live="polite"></span>
+        <a class="text-sm text-muted link" href="mailto:sumantharyan2004@gmail.com">open in mail app</a>
+      </p>
+
+      <p class="contact-row" style="margin-top:0.25rem">
+        <button type="button" class="link copy-btn tabular-nums" data-copy="6304506292" data-feedback="copied-phone" data-fallback-href="tel:+916304506292" aria-describedby="copied-phone">
+          +91 63045 06292
+        </button>
+        <span id="copied-phone" class="chalk chalk-accent copied-feedback" aria-live="polite"></span>
+        <a class="text-sm text-muted link" href="tel:+916304506292">call</a>
+        <span class="text-sm text-muted">· Nellore, AP 524001</span>
+      </p>
+
+      <ul class="social-row">
+        <li>
+          <a class="link" href="https://github.com/sumanth-budida" target="_blank" rel="me noopener">
+            GitHub @sumanth-budida&nbsp;<span class="ext" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="https://www.linkedin.com/in/sumanth-budida/" target="_blank" rel="me noopener">
+            LinkedIn&nbsp;<span class="ext" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="assets/Budida_Sumanth_Resume.pdf" download="Budida_Sumanth_Resume.pdf">
+            Resume <span class="text-muted" style="margin-left:0.25rem" aria-hidden="true">↓</span>
+          </a>
+        </li>
+      </ul>
+
+      <p class="declaration-note">
+        "I hereby declare that the information provided above is true and correct to the best of my knowledge." — Budida Sumanth
+      </p>
+    </section>
+  </main>
+
+  <footer class="container site-footer">
+    <p class="footer-meta">
+      <span>© 2026 Budida Sumanth</span>
+      <span aria-hidden="true">·</span>
+      <span>Nellore, Andhra Pradesh</span>
+      <span aria-hidden="true">·</span>
+      <a class="link" href="https://github.com/sumanth-budida" rel="me noopener" target="_blank">GitHub</a>
+      <a class="link" href="https://www.linkedin.com/in/sumanth-budida/" rel="me noopener" target="_blank">LinkedIn</a>
+    </p>
+    <a href="#top" class="link back-top" data-top>back to top ↑</a>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
