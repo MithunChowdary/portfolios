@@ -5,6 +5,7 @@ Static developer portfolios built from resumes, each tailored to a distinct aest
 - **`Sumanth/`** — Portfolio for **Budida Sumanth** (Front-End Developer), dark chalkboard + monospace aesthetic with SVG chalk marks, extracted avatar, pixel-art banner, interactive layout diagram on `projects.html`, and downloadable resume modal.
 - **`Srinu/`** — Minimal editorial portfolio for **Kanaka Srinu Pasupuleti** (Aspiring Java Developer), warm paper palette with subtle color accents, light/dark toggle, categorized Java/SQL/Web skills, projects, education, and certifications.
 - **`SivaTejananda/`** — Terminal-themed portfolio for **Siva Tejananda Sirigireddy** (Systems & Backend Developer, IIIT Dharwad), dark Gruvbox-inspired monospace design with an interactive stippled developer-at-laptop `<canvas>`, experience timeline, shipped projects, skills table, and `hire.me` contact form.
+- **`Satish/`** — Editorial portfolio for **Satish Prathipati** (Python Full Stack Developer), warm paper / dark theme toggle, pastel radial project cards, color-coded skill chips, internship experience, education, certifications, and interactive connect bento.
 
 ## Preview Locally
 
@@ -14,4 +15,5 @@ Serve any folder with Python's built-in HTTP server:
 python -m http.server 8080 --directory Sumanth
 python -m http.server 8081 --directory Srinu
 python -m http.server 8082 --directory SivaTejananda
+python -m http.server 8083 --directory Satish
 ```
