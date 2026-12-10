@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pagadala Leela Sri Ganesh Guptha — Automation-focused Python Developer building full-stack Flask web applications, REST APIs, and LLM integrations.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Sri Ganesh — Python &amp; Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a href="#content" class="skip-link">Skip to content</a>
+
+  <!-- Sticky Architectural Header -->
+  <header class="site-header">
+    <div class="rail-col header-inner">
+      <a href="#top" class="brand-link">
+        <span class="brand-serif">Sri Ganesh</span>
+        <span class="brand-phonetic">/sri · ga · nesh/</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="top-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+        </nav>
+
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle dark/light theme">
+          <svg id="icon-sun" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="icon-moon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Floating Section Index on XL Screens -->
+  <aside class="floating-index" aria-label="Section index">
+    <h3 class="index-label">Index</h3>
+    <a href="#about" class="index-link is-active" data-index-link="about"><span class="index-line"></span>About</a>
+    <a href="#contact" class="index-link" data-index-link="contact"><span class="index-line"></span>Contact</a>
+    <a href="#projects" class="index-link" data-index-link="projects"><span class="index-line"></span>Projects</a>
+    <a href="#skills" class="index-link" data-index-link="skills"><span class="index-line"></span>Skills</a>
+    <a href="#education" class="index-link" data-index-link="education"><span class="index-line"></span>Education</a>
+  </aside>
+
+  <main id="content">
+    <!-- Hero (no cover photo banner) -->
+    <section aria-labelledby="hero-name">
+      <div class="rail-col hero-inner">
+        <div class="hero-flex">
+          <div class="hero-id">
+            <div class="avatar-frame" aria-hidden="true">
+              <span class="avatar-initials">SG</span>
+              <div class="scanline-overlay">
+                <div class="scanline-beam"></div>
+              </div>
+            </div>
+
+            <div>
+              <h1 id="hero-name" class="hero-name text-glitch">Pagadala Leela Sri Ganesh Guptha</h1>
+              <div class="role-ticker-wrap">
+                <p id="role-ticker" class="role-ticker">Python Automation Developer</p>
+              </div>
+              <p class="hero-subline">
+                <span>Python · Flask · REST APIs · MySQL · LLMs</span>
+                <span aria-hidden="true">·</span>
+                <a href="Pagadala_Leela_Sri_Ganesh_Guptha_Resume_MediBuddy.pdf" target="_blank" rel="noopener" style="text-decoration:underline; text-underline-offset:2px">resume.pdf ↗</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="hero-tools">
+            <button type="button" id="cmd-open" class="icon-btn" title="Open Quick Palette (Ctrl+K)">
+              <span>⌘K</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stripe-band" aria-hidden="true"><div class="rail-col"></div></div>
+
+    <!-- About -->
+    <section aria-labelledby="about-heading">
+      <div id="about" class="section-bar">
+        <span class="tick tick--tl" aria-hidden="true"></span>
+        <span class="tick tick--tr" aria-hidden="true"></span>
+        <span class="tick tick--bl" aria-hidden="true"></span>
+        <span class="tick tick--br" aria-hidden="true"></span>
+        <div class="rail-col">
+          <h2 id="about-heading">About</h2>
+          <span class="section-aside">summary</span>
+        </div>
+      </div>
+
+      <div class="rail-col section-body">
+        <p class="about-text">
+          Automation-focused <strong>Python Developer</strong> with practical experience in <strong>Python</strong>,
+          <strong>JavaScript</strong>, <strong>SQL</strong>, <strong>REST APIs</strong>, <strong>JSON</strong>, and
+          <strong>webhooks</strong>. Comfortable building full-stack web applications with HTML, CSS, and
+          <strong>Flask</strong>, integrating third-party APIs, and automating repetitive tasks through scripting.
+        </p>
+        <p class="about-text" style="margin-top:0.85rem">
+          Familiar with <strong>LLMs</strong> and prompt-based development. Strong logical thinking and problem-solving
+          skills, with a habit of experimenting, debugging, and refining solutions until they work reliably—eager to
+          learn new technologies, take ownership, and collaborate on practical automation solutions.
+        </p>
+      </div>
+    </section>
+
+    <div class="stripe-band stripe-band--sm" aria-hidden="true"><div class="rail-col"></div></div>
+
+    <!-- Contact & Profiles -->
+    <section aria-labelledby="contact-heading">
+      <div id="contact" class="section-bar">
+        <span class="tick tick--tl" aria-hidden="true"></span>
+        <span class="tick tick--tr" aria-hidden="true"></span>
+        <span class="tick tick--bl" aria-hidden="true"></span>
+        <span class="tick tick--br" aria-hidden="true"></span>
+        <div class="rail-col">
+          <h2 id="contact-heading">Contact &amp; Profiles</h2>
+          <span class="section-aside">connect</span>
+        </div>
+      </div>
+
+      <div class="rail-col section-body">
+        <div class="contact-grid">
+          <button type="button" class="contact-chip" data-copy="ganeshpagadala182003@gmail.com" data-fallback="mailto:ganeshpagadala182003@gmail.com">
+            <span class="contact-chip-label">email</span>
+            <span class="contact-chip-val">ganeshpagadala182003@gmail.com</span>
+          </button>
+
+          <button type="button" class="contact-chip" data-copy="6305075383" data-fallback="tel:6305075383">
+            <span class="contact-chip-label">phone</span>
+            <span class="contact-chip-val">6305075383</span>
+          </button>
+
+          <a href="https://github.com/ganeshpagadala" target="_blank" rel="me noopener" class="contact-chip">
+            <span class="contact-chip-label">github</span>
+            <span class="contact-chip-val">github.com/ganeshpagadala ↗</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/ganeshpagadala07" target="_blank" rel="me noopener" class="contact-chip">
+            <span class="contact-chip-label">linkedin</span>
+            <span class="contact-chip-val">in/ganeshpagadala07 ↗</span>
+          </a>
+
+          <a href="https://www.hackerrank.com/profile/ganeshpagadala18" target="_blank" rel="me noopener" class="contact-chip">
+            <span class="contact-chip-label">hackerrank</span>
+            <span class="contact-chip-val">ganeshpagadala18 ↗</span>
+          </a>
+
+          <a href="https://personalized-portfolio-indol.vercel.app" target="_blank" rel="noopener" class="contact-chip">
+            <span class="contact-chip-label">portfolio</span>
+            <span class="contact-chip-val">personalized-portfolio ↗</span>
+          </a>
+        </div>
+        <p id="copy-status" class="copy-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <div class="stripe-band" aria-hidden="true"><div class="rail-col"></div></div>
+
+    <!-- Projects -->
+    <section aria-labelledby="projects-heading">
+      <div id="projects" class="section-bar">
+        <span class="tick tick--tl" aria-hidden="true"></span>
+        <span class="tick tick--tr" aria-hidden="true"></span>
+        <span class="tick tick--bl" aria-hidden="true"></span>
+        <span class="tick tick--br" aria-hidden="true"></span>
+        <div class="rail-col">
+          <h2 id="projects-heading">Projects</h2>
+          <span class="section-aside">2 featured</span>
+        </div>
+      </div>
+
+      <div class="rail-col">
+        <article class="project-card">
+          <div class="project-head">
+            <h3 class="project-title">Fraternity – Knowledge Sharing Social Platform for Professionals</h3>
+            <span class="project-link-tag">Deployed Link</span>
+          </div>
+          <p class="project-stack">Python | Flask | MySQL | REST APIs | SQL | OTP Authentication</p>
+          <ul class="project-bullets">
+            <li>— Built an end-to-end knowledge-sharing platform for professionals using Python, Flask, and MySQL, exposing 10+ JSON-based RESTful endpoints with role-based permissions, secure user authentication, and a modular server-side design.</li>
+            <li>— <strong>Impact:</strong> Took ownership of delivery and shipped the production-ready platform within 6 weeks, speeding up feature rollout by 40% and cutting authentication failures by 25%.</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <h3 class="project-title">Notes Management Web Application</h3>
+            <a href="https://github.com/ganeshpagadala" target="_blank" rel="noopener" class="project-link-tag">GitHub Repository ↗</a>
+          </div>
+          <p class="project-stack">Python | Flask | MySQL | REST APIs | SQL | OTP Authentication</p>
+          <ul class="project-bullets">
+            <li>— Engineered a secure, multi-user Flask application with automated OTP-based two-factor login, full CRUD REST endpoints exchanging JSON data, robust input validation, and consistent error handling.</li>
+            <li>— Debugged and optimized the REST API layer and MySQL queries, restructuring the code into reusable modules, eliminating redundant database calls, and boosting overall response speed.</li>
+            <li>— <strong>Impact:</strong> Brought API response time down from 420ms to below 300ms, lowered database calls by 30%, and verified stability under 500+ simulated concurrent requests.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <div class="stripe-band" aria-hidden="true"><div class="rail-col"></div></div>
+
+    <!-- Technical Skills -->
+    <section aria-labelledby="skills-heading">
+      <div id="skills" class="section-bar">
+        <span class="tick tick--tl" aria-hidden="true"></span>
+        <span class="tick tick--tr" aria-hidden="true"></span>
+        <span class="tick tick--bl" aria-hidden="true"></span>
+        <span class="tick tick--br" aria-hidden="true"></span>
+        <div class="rail-col">
+          <h2 id="skills-heading">Technical Skills</h2>
+          <span class="section-aside">7 domains</span>
+        </div>
+      </div>
+
+      <div class="rail-col">
+        <div class="skill-row">
+          <span class="skill-cat">Programming &amp; Scripting</span>
+          <div class="skill-chips">
+            <span class="chip">Python</span>
+            <span class="chip">JavaScript (ES6+)</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Bash/Shell Scripting</span>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-cat">LLM Development</span>
+          <div class="skill-chips">
+            <span class="chip">Large Language Models (LLMs)</span>
+            <span class="chip">Prompt-Based Application Development</span>
+            <span class="chip">LLM API Integration</span>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-cat">APIs &amp; Backend</span>
+          <div class="skill-chips">
+            <span class="chip">REST APIs</span>
+            <span class="chip">JSON</span>
+            <span class="chip">Webhooks</span>
+            <span class="chip">Third-Party API Integration</span>
+            <span class="chip">Flask</span>
+            <span class="chip">JWT Authentication</span>
+            <span class="chip">OTP-based Authentication</span>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-cat">Frontend</span>
+          <div class="skill-chips">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Bootstrap</span>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-cat">Data &amp; Database</span>
+          <div class="skill-chips">
+            <span class="chip">MySQL</span>
+            <span class="chip">SQL Joins</span>
+            <span class="chip">Subqueries</span>
+            <span class="chip">Aggregate Functions</span>
+            <span class="chip">Query Optimization</span>
+            <span class="chip">Pandas</span>
+            <span class="chip">NumPy</span>
+            <span class="chip">Data Processing</span>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-cat">Tools</span>
+          <div class="skill-chips">
+            <span class="chip">Git</span>
+            <span class="chip">GitHub</span>
+            <span class="chip">VS Code</span>
+            <span class="chip">MS Excel</span>
+          </div>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-cat">Core Concepts</span>
+          <div class="skill-chips">
+            <span class="chip">Task Automation</span>
+            <span class="chip">Debugging &amp; Troubleshooting</span>
+            <span class="chip">Problem Solving</span>
+            <span class="chip">Object-Oriented Programming (OOP)</span>
+            <span class="chip">DBMS</span>
+            <span class="chip">SDLC</span>
+            <span class="chip">Modular Design</span>
+            <span class="chip">Input Validation</span>
+            <span class="chip">Exception Handling</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stripe-band" aria-hidden="true"><div class="rail-col"></div></div>
+
+    <!-- Education & Certifications -->
+    <section aria-labelledby="edu-heading">
+      <div id="education" class="section-bar">
+        <span class="tick tick--tl" aria-hidden="true"></span>
+        <span class="tick tick--tr" aria-hidden="true"></span>
+        <span class="tick tick--bl" aria-hidden="true"></span>
+        <span class="tick tick--br" aria-hidden="true"></span>
+        <div class="rail-col">
+          <h2 id="edu-heading">Education &amp; Certifications</h2>
+          <span class="section-aside">credentials</span>
+        </div>
+      </div>
+
+      <div class="rail-col">
+        <div class="edu-row">
+          <div>
+            <p class="edu-title">B.Tech – Electronics and Communication Engineering</p>
+            <p class="edu-sub">Pragati Engineering College, Surampalem</p>
+          </div>
+          <span class="edu-date">2021 – 2025</span>
+        </div>
+
+        <div class="edu-row">
+          <div>
+            <p class="edu-title">Python Certification</p>
+            <p class="edu-sub">HackerRank</p>
+          </div>
+          <a href="https://www.hackerrank.com/profile/ganeshpagadala18" target="_blank" rel="noopener" class="project-link-tag">Profile ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer matching animeshh.me (without GitHub map or music) -->
+  <footer class="site-footer">
+    <div class="stripe-band stripe-band--sm" aria-hidden="true"><div class="rail-col"></div></div>
+    <div class="footer-box">
+      <div class="rail-col footer-content">
+        <p class="footer-credit">Designed &amp; Developed by <strong>Pagadala Leela Sri Ganesh Guptha</strong></p>
+        <p class="footer-copy">© 2026 All rights reserved.</p>
+        <p class="footer-live">
+          <span class="ping-wrap" aria-hidden="true">
+            <span class="ping-ring"></span>
+            <span class="ping-dot"></span>
+          </span>
+          <span>Surampalem / India · <span id="ist-clock">IST</span></span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick Command Palette Dialog (⌘K / Ctrl+K) -->
+  <dialog id="cmd-dialog" class="cmd-dialog" aria-label="Quick navigation">
+    <div class="cmd-panel">
+      <div class="cmd-head">
+        <span>QUICK COMMANDS</span>
+        <button type="button" id="cmd-close" aria-label="Close">ESC</button>
+      </div>
+      <div class="cmd-list">
+        <a href="#about" class="cmd-item" data-cmd-close><span>Jump to About</span><span>#about</span></a>
+        <a href="#projects" class="cmd-item" data-cmd-close><span>Jump to Projects</span><span>#projects</span></a>
+        <a href="#skills" class="cmd-item" data-cmd-close><span>Jump to Skills</span><span>#skills</span></a>
+        <a href="#education" class="cmd-item" data-cmd-close><span>Jump to Education</span><span>#education</span></a>
+        <a href="Pagadala_Leela_Sri_Ganesh_Guptha_Resume_MediBuddy.pdf" target="_blank" rel="noopener" class="cmd-item" data-cmd-close><span>Open Resume PDF</span><span>↗</span></a>
+        <a href="https://github.com/ganeshpagadala" target="_blank" rel="noopener" class="cmd-item" data-cmd-close><span>Open GitHub</span><span>↗</span></a>
+        <a href="https://www.linkedin.com/in/ganeshpagadala07" target="_blank" rel="noopener" class="cmd-item" data-cmd-close><span>Open LinkedIn</span><span>↗</span></a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

@@ -7,6 +7,7 @@ Static developer portfolios built from resumes, each tailored to a distinct aest
 - **`SivaTejananda/`** — Terminal-themed portfolio for **Siva Tejananda Sirigireddy** (Systems & Backend Developer, IIIT Dharwad), dark Gruvbox-inspired monospace design with an interactive stippled developer-at-laptop `<canvas>`, experience timeline, shipped projects, skills table, and `hire.me` contact form.
 - **`Satish/`** — Editorial portfolio for **Satish Prathipati** (Python Full Stack Developer), warm paper / dark theme toggle, pastel radial project cards, color-coded skill chips, internship experience, education, certifications, and interactive connect bento.
 - **`SuryaKiran/`** — Developer portfolio for **Gadipe Surya Kiran** (Full Stack Software Engineer), dark/light theme toggle, gradient scroll-progress bar, interactive project preview cards (`ShopEZ`, `AudisentX`), slide-on-hover internship row, and color-coded skills/education/certifications tables.
+- **`SriGanesh/`** — Architectural dashed-rail portfolio for **Pagadala Leela Sri Ganesh Guptha** (Python & Full Stack Developer), dark/light theme toggle, diagonal-stripe dividers, corner-ticked `Instrument Serif` section headers, `⌘K` command palette, `Fraternity` & `Notes Management` projects, 7-domain skills matrix, and live IST footer clock.
 
 ## Preview Locally
 
@@ -18,4 +19,5 @@ python -m http.server 8081 --directory Srinu
 python -m http.server 8082 --directory SivaTejananda
 python -m http.server 8083 --directory Satish
 python -m http.server 8084 --directory SuryaKiran
+python -m http.server 8085 --directory SriGanesh
 ```
